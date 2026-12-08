@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-michigan-court-rules",
+  "version": "0.1.0",
+  "description": "Michigan Court Rules (MCR).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-michigan-court-rules": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "michigan-court-rules"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-michigan-court-rules.git"
+  },
+  "mcpName": "io.github.pipeworx-io/michigan-court-rules",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "michigan-court-rules",
+    "gatewaySlug": "michigan-court-rules",
+    "sourceHash": "v1-6e72c0fda87bc6e630525ccc98e555117cf9a70f94bf4e0f2242b1c351d91016",
+    "sourceCommit": "39381ceb1d20060a72c3a57129d3c172b0690e64"
+  }
+}
